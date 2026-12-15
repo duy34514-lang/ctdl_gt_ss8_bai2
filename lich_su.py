@@ -10,10 +10,10 @@ class Node:
 
 class RecentHistory:
     def __init__(self, limit=4):
-        self.head = None      # bài vừa nghe gần nhất
-        self.tail = None      # bài nghe lâu nhất
-        self.size = 0         # số bài trong lịch sử
-        self.limit = limit    # số bài tối đa được giữ
+        self.head = None
+        self.tail = None
+        self.size = 0
+        self.limit = limit
 
     def _find_by_code(self, code):
         """Tìm node có mã code trong danh sách liên kết đôi."""
